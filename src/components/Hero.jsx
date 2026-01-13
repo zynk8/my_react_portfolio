@@ -70,18 +70,16 @@ const Hero = ({darkMode}) => {
                         data-aos-delay='500'> Hi!, I'm JM Carganilla</h1>
                         <p className={`mb-6 sm:mb-8 leading-relaxed 
                         max-w-md sm:max-w-lg ${theme.textSecondary}`}>
-                            It is a long established fact that a reader will 
-                            be distracted by the readable content of a page 
-                            when looking at its layout. The point of using 
-                            Lorem Ipsum is that it has a more-or-less normal 
-                            distribution of letters, as opposed to using 
-                            'Content here, content here', making it look like 
-                            readable English. Many desktop publishing packages 
-                            and web page editors now use Lorem Ipsum as their default 
-                            model text, and a search for 'lorem ipsum' will uncover 
-                            many web sites still in their infancy. Various versions 
-                            have evolved over the years, sometimes by accident, 
-                            sometimes on purpose (injected humour and the like).
+                            In my years of experience being a Web Developer i gained Frontend, Backend and Database Administration.
+                            I also gained Graphics and Web Design as well as API integrations that helps me build a user friendly applications and systems.
+                            Deployed Projects thru version control tools like Git and CPanel. Integrated REST, SOAP APIs, SEO GTM and GA4.
+                            
+                        </p>
+                        <p className={`mb-6 sm:mb-8 leading-relaxed 
+                        max-w-md sm:max-w-lg ${theme.textSecondary}`}>
+                            I am always eager to learn new technologies and enjoy solving comlplex problems that leads to better experiences.
+                            Having that said, i believe that my knowledge and skills together with my passion in continue improvement and development
+                            will contribute to the compan's goal and success. 
                         </p>
 
                         {/* Buttons */}

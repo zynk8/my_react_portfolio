@@ -89,11 +89,11 @@ const Skills = ({ darkMode }) => {
                     </span> 
                 </h1>
                 <p 
-                className="text-lg max-w-2xl mx-auto leading-relaxed"
+                className="text-base max-w-6xl mx-auto leading-relaxed"
                 style={{
                     color: darkMode ? '#d1d5db' : '#4b5563'
                 }}>
-                    This is a text context of skills please disregard for the mean time and will update this soon.
+                    I’m a Software and Web Developer skilled in Laravel, modern PHP stacks, and frontend frameworks like React, Tailwind, ShadCN, and DaisyUI, with added creativity as a Graphic Artist and Web Designer. I also know the basics of C#, Python, and Django, and have deployed a MERN stack API with JWT authentication to production, showing adaptability across multiple technologies.
                 </p>
             </div>
             {/*Mandated Skills*/}

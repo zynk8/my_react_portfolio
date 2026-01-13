@@ -30,7 +30,7 @@ const About = ({ darkMode }) => {
                     </h1>
                 </header>
                 <p
-                    className={`text-sm sm:text-base lg:text-lg xl:text-xl mb-6 
+                    className={`text-sm sm:text-base md:text-base lg:text-base xl:text-base mb-6 
                     sm:mb-8 leading-relaxed bg-gradient-to-r from-orange-900/10 
                     to-orange-900/5 p-4 sm:p-6 rounded-xl sm:rounded-2xl backdrop-blur-sm 
                     ${
@@ -39,7 +39,12 @@ const About = ({ darkMode }) => {
                     data-aos="fade-up"
                     data-aos-delay="400"
                 >
-                    It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English.
+                    I was born on January 21, 1992, in Talugtug, Nueva Ecija, and graduated with my bachelor’s
+                    degree in 2016. I’m a proud father of three children, and while not yet married, 
+                    family remains at the center of my life. Outside of work, I enjoy watching Netflix, Disney, 
+                    and YouTube, as well as playing Mobile Legends and Clash of Clans. 
+                    Dancing is a passion of mine because it reflects my commitment to continuous learning and personal growth. 
+                    My hobbies include basketball, badminton, playing guitar, and singing. All of which keep me active, creative, and balanced.
                 </p>
                 <div className="flex flex-wrap justify-center lg:justify-start 
                 gap-4 sm:gap-6 lg:gap-8 mb-6 sm:mb-8">
