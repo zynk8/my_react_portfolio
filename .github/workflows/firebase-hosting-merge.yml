@@ -23,10 +23,8 @@ jobs:
           rm -rf node_modules package-lock.json
           npm install --legacy-peer-deps
 
-      - name: Build React app 
-        run: | 
-          cd my_react_portfolio 
-          npm run build
+      - name: Build React app
+        run: npm run build
 
       - name: Deploy to Firebase Hosting
         uses: FirebaseExtended/action-hosting-deploy@v0
