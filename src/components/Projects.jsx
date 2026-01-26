@@ -1,9 +1,9 @@
-import beecruit from '../assets/projects/beecruit.png'
-import stxla from '../assets/projects/stxla.png'
-import avatarpack from '../assets/projects/avatarpack.png'
-import clearvision from '../assets/projects/clearvision.png'
-import rictedkennels from '../assets/projects/rictedkennels.png'
-import myportfolio from '../assets/projects/myportfolio.png'
+import beecruit from '../assets/projects/beecruit.PNG'
+import stxla from '../assets/projects/stxla.PNG'
+import avatarpack from '../assets/projects/avatarpack.PNG'
+import clearvision from '../assets/projects/clearvision.PNG'
+import rictedkennels from '../assets/projects/rictedkennels.PNG'
+import myportfolio from '../assets/projects/myportfolio.PNG'
 
 const Projects = ({darkMode}) => {
     const projects = [
