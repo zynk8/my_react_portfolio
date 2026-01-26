@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "public": "build",
+    "public": "my_react_portfolio/build",
     "ignore": [
       "firebase.json",
       "**/.*",
